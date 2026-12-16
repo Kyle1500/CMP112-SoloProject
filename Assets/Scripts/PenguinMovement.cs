@@ -8,6 +8,7 @@ public class PenguinMovement : MonoBehaviour
 
     private Rigidbody2D rb;
     private SpriteRenderer sprite;
+    private Animator anim;
     private float moveInput;
     private bool isGrounded;
 
@@ -15,6 +16,7 @@ public class PenguinMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         sprite = GetComponent<SpriteRenderer>();
+        anim = GetComponent<Animator>();
     }
 
 
@@ -37,6 +39,11 @@ public class PenguinMovement : MonoBehaviour
         {
             sprite.flipX = moveInput < 0;
         }
+
+        anim.SetBool("isWalking", moveInput != 0f);
+        anim.SetBool("isGrounded", isGrounded);
+        anim.SetFloat("yVelocity", rb.linearVelocity.y);
+
 
         // Jump
         if (Keyboard.current.spaceKey.wasPressedThisFrame && isGrounded)
