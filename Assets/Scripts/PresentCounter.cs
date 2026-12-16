@@ -10,5 +10,10 @@ public class PresentCounter : MonoBehaviour
     {
         presents++;
         counterText.text = "" + presents + "/20";
+
+        if (presents >= 20)
+        {
+            counterText.color = new Color32(255, 214, 42, 255);
+        }
     }
 }
