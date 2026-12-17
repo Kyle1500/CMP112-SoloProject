@@ -14,6 +14,7 @@ public class PresentCounter : MonoBehaviour
     void Start()
     {
         source = GetComponent<AudioSource>();
+        source.pitch = 0.8f;
     }
 
     public void AddPresent()
@@ -21,7 +22,7 @@ public class PresentCounter : MonoBehaviour
         // Play collect sound
         source.PlayOneShot(collectSound, 1.0f);
         // Randomise pitch
-        source.pitch = source.pitch + 0.1f;
+        source.pitch = source.pitch + 0.05f;
 
         presents++;
 
