@@ -3,12 +3,28 @@ using TMPro;
 
 public class PresentCounter : MonoBehaviour
 {
+    // Audio Variables
+    private AudioSource source;
+    public AudioClip collectSound;
+
     public int presents = 0;
     public TMP_Text counterText;
 
+
+    void Start()
+    {
+        source = GetComponent<AudioSource>();
+    }
+
     public void AddPresent()
     {
+        // Play collect sound
+        source.PlayOneShot(collectSound, 1.0f);
+        // Randomise pitch
+        source.pitch = source.pitch + 0.1f;
+
         presents++;
+
         counterText.text = "" + presents + "/20";
 
         if (presents >= 20)
