@@ -142,7 +142,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.1196346
+      value: -7.54
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -208,7 +208,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.8859708
+      value: 10.38
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -485,7 +485,7 @@ Camera:
   far clip plane: 55.01
   field of view: 34
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 3
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -510,7 +510,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: 0, y: -2, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -784,7 +784,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.285648
+      value: 9.54
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1234,7 +1234,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.5709305
+      value: -6.58
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1477,7 +1477,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.8906233
+      value: -1.69
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1558,7 +1558,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.6511838
+      value: -3.01
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1957,7 +1957,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.28517997
+      value: 0.37
       objectReference: {fileID: 0}
     - target: {fileID: 8997175562018548952, guid: f8fefc04126b8ab4da1dca34e4cfafbd, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2116,7 +2116,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0
-  m_GravityScale: 1
+  m_GravityScale: 1.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
