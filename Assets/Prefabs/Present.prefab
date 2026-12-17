@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 978794315199553773}
   - component: {fileID: 8537565075874066952}
   - component: {fileID: 8967561784132684229}
+  - component: {fileID: 4287316868146635930}
   m_Layer: 0
   m_Name: Present
   m_TagString: Untagged
@@ -152,3 +153,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4dddb21e465415f47b370a2bca2b40f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!114 &4287316868146635930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3211447321044106357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee590aa8bd52c554a9fddd40eb488819, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PresentFloat
+  floatHeight: 0.15
+  floatSpeed: 3
